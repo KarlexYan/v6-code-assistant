@@ -1,0 +1,10 @@
+build/
+.gradle/
+.idea/
+*.iml
+
+# 原插件 jar 由使用者自行放入（见 libs/README.md），不进仓库
+libs/*.jar
+
+# Gradle wrapper 只提交脚本与配置；二进制 jar 用 README 里的一条命令补齐
+gradle/wrapper/gradle-wrapper.jar
