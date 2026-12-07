@@ -40,7 +40,7 @@ object EnvSupport {
         return try {
             val process = ProcessBuilder(
                 shell, "-lic",
-                "echo \"__IMS_PATH__$PATH\"; echo \"__IMS_JAVA_HOME__$JAVA_HOME\""
+                "echo \"__IMS_PATH__\$PATH\"; echo \"__IMS_JAVA_HOME__\$JAVA_HOME\""
             ).redirectErrorStream(true).start()
             val output = process.inputStream.bufferedReader().readText()
             process.waitFor(10, TimeUnit.SECONDS)
