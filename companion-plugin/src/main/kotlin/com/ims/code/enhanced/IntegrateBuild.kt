@@ -80,7 +80,7 @@ object IntegrateBuild {
             return fail(project, "integrate-server 目录不存在：${moduleDir.absolutePath}")
         }
         val mvn = resolveExecutable("mvn")
-        LOG.info("integrate build: mvn=${mvn ?: \"<not found>\"}")
+        LOG.info("integrate build: mvn=${mvn ?: "<not found>"}")
         if (mvn == null) {
             return fail(project, "找不到 mvn，请确认 Maven 已安装并在登录 shell 的 PATH 中")
         }
@@ -175,7 +175,7 @@ object IntegrateBuild {
         indicator.text = "构建 integrate-server..."
 
         val mvn = resolveExecutable("mvn")
-        LOG.info("integrate build: mvn=${mvn ?: \"<not found>\"}")
+        LOG.info("integrate build: mvn=${mvn ?: "<not found>"}")
         if (mvn == null) {
             return fail(project, "找不到 mvn，请确认 Maven 已安装并在登录 shell 的 PATH 中")
         }
