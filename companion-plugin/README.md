@@ -17,6 +17,8 @@ Gradle wrapper 的二进制（仓库只提交脚本）：
 ```bash
 curl -fLo gradle/wrapper/gradle-wrapper.jar \
   https://raw.githubusercontent.com/gradle/gradle/v8.4.0/gradle/wrapper/gradle-wrapper.jar
+
+chmod +x gradlew   # 新克隆下来可能没有可执行位
 ```
 
 编译还需要一个原插件 jar（只用于编译期取符号，不会打进产物），放一份到 `libs/`：
