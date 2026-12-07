@@ -1,0 +1,32 @@
+<idea-plugin>
+    <id>com.ims.code.enhanced.build</id>
+    <name>IMS V6 构建增强</name>
+    <vendor>local</vendor>
+
+    <description><![CDATA[
+        IMS V6 Code Assistant 的伴生插件，补齐官方「构建项目」的三个痛点：<br/>
+        <ul>
+            <li>记住上次的输出目录，不用每次重选</li>
+            <li>「保持当前版本」勾选，勾上后不改写任何项目文件的版本号</li>
+            <li>构建列表支持 integrate-server（Spring Boot 部署目录整体打包）</li>
+        </ul>
+        依赖 IMS V6 Code Assistant（本插件复用其构建引擎与打包规则），必须与原插件同时启用。
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.java</depends>
+    <depends>com.ims.code.helper</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <notificationGroup id="ImsEnhancedBuild" displayType="BALLOON" isLogByDefault="true"/>
+    </extensions>
+
+    <actions>
+        <action id="ImsEnhancedBuildAction"
+                class="com.ims.code.enhanced.EnhancedBuildAction"
+                text="构建项目（增强）"
+                description="记住输出目录、保持版本号、支持 integrate-server">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>
